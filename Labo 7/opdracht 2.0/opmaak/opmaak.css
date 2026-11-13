@@ -1,0 +1,37 @@
+/* sectie Vrienden */
+#vrienden table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #006699;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#vrienden thead th {
+    background: #006699;
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+}
+
+#vrienden tbody td {
+    padding: 8px 10px;
+    color: #00496b;
+    border-left: 1px solid #e1eef4;
+}
+
+#vrienden tbody td:first-child {
+    border-left: none;
+}
+
+#vrienden tbody tr:nth-child(even) {
+    background: #e1eef4;
+}
+
+#vrienden tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+#vrienden tbody tr:hover {
+    background: #b9d9e8;
+}

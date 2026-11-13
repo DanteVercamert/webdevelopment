@@ -1,0 +1,39 @@
+
+table {
+    border: 2px solid black;
+    border-spacing: 0;
+}
+
+th, td {
+    width: 50px;
+    height: 30px;
+    border: 1px dotted gray;
+    font-size: 24px;
+}
+
+.maand {
+    background-color: rgb(170, 170, 200);
+    text-align: center;
+}
+
+.dagen {
+    background-color: rgb(35, 37, 70);
+    color: rgb(200, 190, 240);
+}
+
+/* Zondag en zaterdag */
+td:first-child,
+td:last-child {
+    background-color: rgb(255, 220, 220);
+}
+
+/* Dagen van andere maanden */
+.andere-maand {
+    background-color: lightgray !important;
+    color: darkgray;
+}
+
+/* Feestdagen */
+.feestdag {
+    background-color: rgb(250, 120, 120) !important;
+}

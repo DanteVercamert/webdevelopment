@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 0.75em;
+    margin: 0;
+    padding: 10px 0;
+    background-color: #ffffff;
+}
+
+/* de hele pagina: 95% breed, gecentreerd */
+body > section {
+    width: 95%;
+    margin: 0 auto;
+}
+
+/* header van de pagina met afbeelding */
+section > header {
+    background-image: url("header.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 70px;
+}
+section > header h1 {
+    color: #ffffff;
+    margin: 0;
+    padding: 10px;
+    font-size: 2em;
+}
+
+/* menubalk */
+nav {
+    background-color: #333333;
+    color: #66ff33;
+    padding: 6px 10px;
+}
+nav a {
+    color: #66ff33;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* grijze artikelvakken */
+article {
+    background-color: #eeeeee;
+    padding: 10px 15px;
+    margin-top: 5px;
+}
+article > header h2 {
+    color: #444444;
+    text-decoration: underline;
+    font-size: 1.3em;
+    margin: 0 0 10px 0;
+}
+article p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+}
+article > footer a {
+    color: #0000ee;
+}
+
+/* footer van de pagina */
+section > footer {
+    font-size: 0.8em;
+    padding: 8px 0;
+}

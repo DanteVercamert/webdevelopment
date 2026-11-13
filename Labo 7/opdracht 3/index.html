@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>persoonlijke pagina</title>
+  <style>
+    .titel {
+      font-size: xx-large;
+      font-family: Algerian;
+      text-align: center;
+    }
+    .achtergrond {
+      background-color: orangered;
+    }
+    .Vince {
+      width: 250px;
+      height: 250px;
+    }
+    .benadrukt {
+      font-weight: bold;
+    }
+    .Beer {
+      width: 300px;
+      height: 200px;
+    }
+
+    /* sectie Vrienden */
+    #vrienden table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid #006699;
+      background: #ffffff;
+    }
+    #vrienden thead th {
+      background: #006699;
+      color: #ffffff;
+      padding: 10px;
+      text-align: left;
+    }
+    #vrienden tbody td {
+      padding: 8px 10px;
+      color: #00496b;
+      border-left: 1px solid #e1eef4;
+    }
+    #vrienden tbody td:first-child {
+      border-left: none;
+    }
+    #vrienden tbody tr.alt td {
+      background: #e1eef4;
+    }
+    #vrienden tbody tr:hover td {
+      background: #b9d9e8;
+    }
+
+    /* opdracht 3 */
+    .onbekend {
+      background-color: red;
+    }
+  </style>
+</head>
+<body class="achtergrond">
+
+<header>
+  <h1 class="titel">Vince Lanone</h1>
+</header>
+
+<main>
+  <section>
+    <h2>persoonsgegevens</h2>
+    <ul>
+      <li>Vince Lanone</li>
+      <li>USA Amerika</li>
+      <li>+1242 / 001242</li>
+      <li><a href="mailto:VinceLanone@gmail.com">VinceLanone@gmail.com</a></li>
+    </ul>
+    <img src="images/vince.jpeg" class="Vince" alt="mijn foto">
+  </section>
+
+  <section>
+    <h2>Hobby's</h2>
+    <ul>
+      <li><a href="https://sporza.be/nl/categorie/andere-sporten/hockey/">hockey</a></li>
+    </ul>
+    <p>Vince speelt regelmatig hockey met vrienden en heeft ook een youtube kanaal.</p>
+
+    <ul>
+      <li><a href="https://shopaestheticcrew.com/">Zijn website</a></li>
+    </ul>
+    <p>Vince heeft ook een eigen kledingmerk! Die promoot hij aan de hand van zijn Youtube videos.</p>
+  </section>
+
+  <section>
+    <h2>interesses</h2>
+    <p class="benadrukt">Bier</p>
+    <p>Vince is niet alleen goed in hockey, Ook kan hij veel alcohol naar binnen schuiven (Geen voorbeeldfunctie nattuurlijk) Maar dit doet hij voor de intrtainment van zijn kijkers!</p>
+    <img class="Beer" src="images/bier.jpg" alt="Bier">
+  </section>
+
+  <section id="vrienden">
+    <h2>Vrienden</h2>
+    <table>
+      <thead>
+      <tr>
+        <th>Voornaam</th>
+        <th>Familienaam</th>
+        <th>Postcode</th>
+        <th>Gemeente</th>
+        <th>Geboortedatum</th>
+        <th>Hobby</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+        <td>Emma</td><td>Janssens</td><td>8500</td><td>Kortrijk</td>
+        <td class="onbekend">onbekend</td><td>Fotografie</td>
+      </tr>
+      <tr class="alt">
+        <td>Lucas</td><td>Peeters</td><td>8800</td><td>Roeselare</td>
+        <td class="onbekend">onbekend</td><td>Voetbal</td>
+      </tr>
+      <tr>
+        <td>Noor</td><td>Maes</td><td>9000</td><td>Gent</td>
+        <td>12/05/2004</td><td>Gamen</td>
+      </tr>
+      <tr class="alt">
+        <td>Milan</td><td>Claes</td><td>8400</td><td>Oostende</td>
+        <td>03/09/2003</td><td>Zwemmen</td>
+      </tr>
+      <tr>
+        <td>Lena</td><td>Willems</td><td>8900</td><td>Ieper</td>
+        <td>21/01/2001</td><td>Lezen</td>
+      </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+</body>
+</html>
