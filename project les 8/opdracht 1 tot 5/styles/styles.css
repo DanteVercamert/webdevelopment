@@ -1,0 +1,35 @@
+div {
+	center-align:center;
+}
+
+.tall {
+	height:150px;
+}
+.area {
+	width:100px;
+	height:100px;
+	background:red;
+	display:inline;
+	font-size: 16px;
+	line-height: 100px;
+	text-align: center;
+	display: table-cell;
+	vertical-align: middle;
+	text-align: center;
+}
+
+
+
+.short {
+	height:50px;
+}
+
+.floaty{
+	float:left;
+	background:green;
+}
+
+.break {
+	clear:both;
+	background:blue;
+}

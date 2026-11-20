@@ -1,0 +1,90 @@
+/* Cocktail-bar – oefening, passend bij de originele HTML */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font: 1.2em Verdana, Helvetica, Arial, sans-serif;
+    color: #444444;
+    background: white;
+}
+
+#wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+}
+
+#imgHeader {
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2 {
+    color: #007e7e;
+}
+
+h1 {
+    font-size: 150%;
+}
+
+h2 {
+    font-size: 130%;
+}
+
+/* 70% links en resterende 30% rechts */
+#content {
+    width: 70%;
+    float: left;
+}
+
+#elixirs {
+    width: 30%;
+    float: right;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #007e7e;
+    background: white;
+    line-height: 1.3;
+}
+
+#elixirs h1 {
+    color: #333333;
+}
+
+#elixirs h2 {
+    color: #a52a52;
+}
+
+#elixirs a:hover {
+    background-color: brown;
+    color: white;
+}
+
+/* Het gekleurde citaatvak */
+#guarantee {
+    margin: 30px;
+    padding: 20px;
+    color: #444444;
+    background-color: #a7cece;
+    border: 1px dashed white;
+}
+
+.cd {
+    font-style: italic;
+}
+
+.artist {
+    font-weight: bold;
+}
+
+footer {
+    clear: both;
+    padding: 12px 0;
+    text-align: center;
+    font-size: 50%;
+}
