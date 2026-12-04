@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Composition A - Mondriaan met Bootstrap 5</title>
+    <link rel="stylesheet" href="style/bootstrap-grid.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+<div class="container-fluid painting">
+
+    <!-- Bovenste deel: A + B (links, gestapeld) en C (rood) -->
+    <div class="row g-0">
+        <div class="col-3">
+            <div id="a"></div>
+            <div id="b"></div>
+        </div>
+        <div class="col-9">
+            <div id="c"></div>
+        </div>
+    </div>
+
+    <!-- Onderste deel: D (blauw), E (wit) en F + G (rechts, gestapeld) -->
+    <div class="row g-0">
+        <div class="col-3">
+            <div id="d"></div>
+        </div>
+        <div class="col-9">
+            <div class="row g-0">
+                <div class="col-11">
+                    <div id="e"></div>
+                </div>
+                <div class="col-1">
+                    <div id="f"></div>
+                    <div id="g"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

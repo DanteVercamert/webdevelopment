@@ -1,0 +1,11 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 2rem 0; }
+.box {
+    min-height: 140px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+.light { background: #dbdee5; }
+.dark  { background: #aab1b9; }
