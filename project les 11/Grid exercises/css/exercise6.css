@@ -1,0 +1,48 @@
+/* Mobile first: standaard (vanaf 320px) = 1 kolom, volgorde 2 - 1 - 3 - 4 */
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "b2"
+        "b1"
+        "b3"
+        "b4";
+    gap: 8px;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+.block{
+    padding: 20px;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.block1{ grid-area: b1; background-color: #b63566; }
+.block2{ grid-area: b2; background-color: #7470a8; }
+.block3{ grid-area: b3; background-color: #7f8fc4; }
+.block4{ grid-area: b4; background-color: #a3d3da; }
+
+/* Breder dan 772px: 1 kolom, volgorde 1 - 3 - 2 - 4 */
+@media (min-width: 773px) {
+    main{
+        grid-template-areas:
+            "b1"
+            "b3"
+            "b2"
+            "b4";
+    }
+}
+
+/* Breder dan 992px: blok 4 is dubbel zo groot als blok 3 (1fr / 2fr) */
+@media (min-width: 993px) {
+    main{
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "b1 b1"
+            "b2 b2"
+            "b3 b4";
+    }
+}
