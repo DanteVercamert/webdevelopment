@@ -1,0 +1,83 @@
+html {
+    background-color: #333;
+    font-family: helvetica;
+}
+
+* {
+    padding: 10px;
+}
+
+body {
+    margin: 5px;
+    background-color: white;
+    font-size: 1em;
+}
+
+header, footer {
+    background: #ddaa00;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px 2px;
+    background-color: #ccc;
+}
+
+nav a {
+    flex: 1;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #ddaa00;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* eerste versie: maximaal 700px, kaarten onder elkaar */
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+}
+
+main div {
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    background-color: white;
+}
+
+img {
+    padding: 0;
+    width: 100%;
+}
+
+main a {
+    margin-top: auto;
+    border: 1px solid #333;
+    color: #333;
+    text-align: center;
+    text-decoration: none;
+}
+
+footer {
+    border-top: 5px solid black;
+}
+
+/* tweede versie: breder dan 700px, kaarten naast elkaar */
+@media (min-width: 701px) {
+    main {
+        flex-direction: row;
+    }
+
+    main div {
+        flex: 1;
+    }
+}
